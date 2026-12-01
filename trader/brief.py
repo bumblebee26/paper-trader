@@ -28,7 +28,6 @@ SHOCK_PCT = 2.0
 LIVE = {"^INDIAVIX": "india_vix", "^GSPC": "sp500", "^IXIC": "nasdaq", "BZ=F": "brent", "INR=X": "usd_inr",
         **{a: a for a in ADRS}}
 CALENDARS = {"NSE": "^NSEI", "US": "^GSPC"}
-FRESHNESS = {"nse_prices": "NSE", "technical_scanner": "NSE"}
 
 QUERIES = {
     "freshness": "SELECT source, CAST(latest_date AS STRING) AS latest_date FROM stocks.gold.data_freshness",
