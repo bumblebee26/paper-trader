@@ -1,5 +1,10 @@
 # paper-trader
 
+> **Archived on 1 Dec 2026.** Every schedule is paused and the cloud resources are being deleted; this repository is
+> kept read-only as a record. See [docs/SHUTDOWN.md](docs/SHUTDOWN.md) for the final state, what the experiment
+> found and how to restart, and [docs/REBUILD_SPEC.md](docs/REBUILD_SPEC.md) to rebuild the platform as one
+> repository on Upstox data.
+
 📝 Project write-up on LinkedIn: <https://lnkd.in/p/deDTKYeT>
 
 A **mock intraday trader for NSE stocks** with dummy money (an Rs 40,000 intraday pool, part of an Rs 2,00,000 dummy portfolio). Claude reads the market,
